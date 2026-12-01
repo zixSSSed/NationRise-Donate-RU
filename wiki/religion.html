@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    
+    <meta name="theme-color" content="#0d0a14" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-Bj0Sstpt.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DqWdHg3M.css">
+      <title>Религии — вики NationRise</title>
+    <meta name="description" content="Религии на Minecraft-сервере NationRise: как это работает, команды и советы." />
+    <link rel="canonical" href="https://nationrise.space/wiki/religion" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="NationRise" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Религии — вики NationRise" />
+    <meta property="og:description" content="Религии на Minecraft-сервере NationRise: как это работает, команды и советы." />
+    <meta property="og:url" content="https://nationrise.space/wiki/religion" />
+    <meta property="og:image" content="https://nationrise.space/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"><div class="seo-static"><nav><a href="/">Главная</a> · <a href="/wiki">Вики</a> · <a href="/shop">Магазин</a> · <a href="/check">Проверка на читы</a></nav><article><h1>Религии</h1>
+<p><strong>Веру выбирает игрок, а не город.</strong> Мэр решает только, какая религия будет
+государственной — от этого зависят цены на ритуалы, и больше ничего.</p>
+<p>Религия — это не строчка в профиле и не набор запретов. Это <strong>ритуалы</strong>: приходишь к
+алтарю, тратишь ресурсы, получаешь благословение на время. Кончилось — приходи снова.</p>
+<hr/>
+<h2>Как начать</h2>
+<ol>
+<li><code>/religion</code> — меню шести вер. Выбираете свою.</li>
+<li><code>/religion where</code> — где стоят алтари. Идёте к ближайшему.</li>
+<li>Правый клик по алтарю — список ваших ритуалов.</li>
+</ol>
+<p>Веру можно сменить <strong>раз в 7 дней</strong>, и смена <strong>обнуляет накопленную веру</strong>. Прыгать между
+религиями за бонусом невыгодно — в этом и смысл.</p>
+<hr/>
+<h2>Вера</h2>
+<p>Вера — ваш личный счётчик. Она ничего не тратит и не сгорает, только копится и открывает
+ступени ритуалов.</p>
+<table><thead><tr><th>Откуда</th><th>Сколько</th></tr></thead><tbody><tr><td>Каждый час в игре с религией</td><td>+1</td></tr><tr><td>Молитва у алтаря (<code>/religion pray</code>, раз в 30 мин)</td><td>+1</td></tr><tr><td>Участие в большом ритуале</td><td>+3</td></tr></tbody></table>
+<table><thead><tr><th>Ступень</th><th>Нужно веры</th></tr></thead><tbody><tr><td>Малые ритуалы</td><td>0 — доступны сразу</td></tr><tr><td>Большие</td><td>25</td></tr><tr><td>Великие</td><td>75</td></tr></tbody></table>
+<p>Молитва существует ради тех, кому пока нечем платить за ритуал: вера накопится сама,
+просто медленнее.</p>
+<hr/>
+<h2>Три ступени ритуалов</h2>
+<table><thead><tr><th>Ступень</th><th>Кто нужен</th><th>Держится</th><th>На кого</th></tr></thead><tbody><tr><td><strong>Малый</strong></td><td>вы один</td><td>25 минут</td><td>на вас</td></tr><tr><td><strong>Большой</strong></td><td>3 единоверца <strong>вместе у алтаря</strong></td><td>2 часа</td><td>на всех участников</td></tr><tr><td><strong>Великий</strong></td><td>5 человек + Храм 3 ур.</td><td>сутки</td><td>на <strong>весь город</strong></td></tr></tbody></table>
+<p>Большой ритуал — единственная механика на сервере, ради которой нужно договориться и
+прийти в одно место в одно время. Радиус вокруг алтаря — 12 блоков; отойти и нажать
+кнопку из чата не выйдет.</p>
+<hr/>
+<h2>Алтарь</h2>
+<p>Алтарь — обычный блок, который мэр помечает командой:</p>
+<pre><code>/t set altar
+</code></pre>
+<p>Наведитесь на блок в пределах шести шагов — он и станет алтарём. Блок должен стоять на
+земле своего города, и в городе должен быть <strong>Храм</strong>. Ставьте что-нибудь заметное:
+искать алтарь придут и чужие.</p>
+<hr/>
+<h2>Государственная религия</h2>
+<p>Мэр может объявить одну из религий государственной: <code>/t religion add &lt;название&gt;</code>
+(нужен Храм).</p>
+<table><thead><tr><th>Кто проводит ритуал у этого алтаря</th><th>Цена</th></tr></thead><tbody><tr><td>Единоверец государственной религии</td><td><strong>−30%</strong></td></tr><tr><td>Все остальные</td><td><strong>+30%</strong></td></tr></tbody></table>
+<p>Это единственное, что религия даёт городу, и единственный повод для трений между
+городами на этой почве. Никаких «тебе сюда нельзя» нет — есть только «тебе тут дороже».</p>
+<hr/>
+<h2>Почему религии не перевешивают друг друга</h2>
+<p>У каждой веры <strong>свой ингредиент</strong>. Религия становится популярной — растёт спрос на её
+ресурс, <a href="/wiki/trade">биржа</a> поднимает цену, ритуалы дорожают, часть игроков уходит в другую
+веру. Религии выравнивают друг друга сами, без ручной подкрутки цифр.</p>
+<p>Поэтому не ищите «лучшую»: полосы намеренно разные и в лоб не сравниваются.</p>
+<hr/>
+<h2>✝ Христианство — защита</h2>
+<p><strong>Ингредиент: золото</strong></p>
+<table><thead><tr><th>Ритуал</th><th>Цена</th><th>Эффект</th></tr></thead><tbody><tr><td>Благословение</td><td>20 золота</td><td>+2% урона по врагам (удары и выстрелы), 25 мин</td></tr><tr><td>Отпевание</td><td>80 золота + 3 чел.</td><td>2 часа: смерть не отнимает опыт</td></tr><tr><td>Крестный ход</td><td>192 золота + Храм 3</td><td>сутки: всему городу <strong>−15% урона от мобов и окружения</strong> (огонь, падение, лава, криперы); урон от игроков не режется</td></tr></tbody></table>
+<h2>☪ Ислам — достаток</h2>
+<p><strong>Ингредиент: изумруды</strong></p>
+<table><thead><tr><th>Ритуал</th><th>Цена</th><th>Эффект</th></tr></thead><tbody><tr><td>Барака</td><td>16 изумрудов</td><td>+15% выручки у скупщика, 25 мин</td></tr><tr><td>Закят</td><td>64 изумруда + 3 чел.</td><td>2 часа: +10% заработка участникам, столько же в банк города</td></tr><tr><td>Хадж</td><td>144 изумруда + Храм 3</td><td>сутки: −25% на все городские постройки</td></tr></tbody></table>
+<h2>☸ Буддизм — труд</h2>
+<p><strong>Ингредиент: железо</strong></p>
+<table><thead><tr><th>Ритуал</th><th>Цена</th><th>Эффект</th></tr></thead><tbody><tr><td>Сосредоточение</td><td>48 железа</td><td>инструменты тупятся вдвое медленнее, 25 мин</td></tr><tr><td>Община</td><td>160 железа + 3 чел.</td><td>2 часа: +25% выработки на <a href="/wiki/jobs">работах</a></td></tr><tr><td>Колесо</td><td>320 железа + Храм 3</td><td>сутки: <a href="/wiki/minions">миньоны</a> города быстрее на 30%</td></tr></tbody></table>
+<h2>✡ Иудаизм — знание</h2>
+<p><strong>Ингредиент: лазурит и опыт</strong></p>
+<table><thead><tr><th>Ритуал</th><th>Цена</th><th>Эффект</th></tr></thead><tbody><tr><td>Изучение</td><td>48 лазурита</td><td>+20% опыта, 25 мин</td></tr><tr><td>Хаврута</td><td>128 лазурита + 3 чел.</td><td>2 часа: опыт участников общий — где бы они ни были</td></tr><tr><td>Завет</td><td>160 бутылочек опыта + Храм 3</td><td>сутки: наковальня в городе не копит стоимость</td></tr></tbody></table>
+<p>Завет снимает ванильную боль: «Слишком дорого» на наковальне больше не появляется, и
+старые вещи снова можно чинить.</p>
+<h2>⛩ Синтоизм — природа и дорога</h2>
+<p><strong>Ингредиент: рыба и цветы</strong></p>
+<table><thead><tr><th>Ритуал</th><th>Цена</th><th>Эффект</th></tr></thead><tbody><tr><td>Ками</td><td>32 рыбы</td><td>Удача: лучше редкость улова и находок, 25 мин</td></tr><tr><td>Мацури</td><td>96 рыбы + 3 чел.</td><td>2 часа: клёв на 20 % быстрее, опыт рыбака ×2</td></tr><tr><td>Тории</td><td>160 цветов + Храм 3</td><td>сутки: на земле города не спавнится нежить, животные плодятся вдвое, жителям видно ясное небо</td></tr></tbody></table>
+<h2>ॐ Индуизм — жизнь</h2>
+<p><strong>Ингредиент: пшеница, мёд, морковь</strong></p>
+<table><thead><tr><th>Ритуал</th><th>Цена</th><th>Эффект</th></tr></thead><tbody><tr><td>Прасад</td><td>96 пшеницы</td><td>еда насыщает в 1.35 раза, 25 мин</td></tr><tr><td>Сева</td><td>48 мёда + 3 чел.</td><td>2 часа: пока рядом (16 блоков) другой участник — обоим Регенерация I</td></tr><tr><td>Ягья</td><td>192 моркови + Храм 3</td><td>сутки: урожай в городе растёт вдвое быстрее и даёт на единицу больше</td></tr></tbody></table>
+<p>Сева работает <strong>только вместе</strong>: в одиночку она не даёт ничего.</p>
+<hr/>
+<h2>Команды</h2>
+<table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>/religion</code></td><td>меню вер и ваша ступень</td></tr><tr><td><code>/religion join &lt;вера&gt;</code></td><td>принять веру</td></tr><tr><td><code>/religion leave</code></td><td>отречься (вера обнуляется)</td></tr><tr><td><code>/religion pray</code></td><td>помолиться у алтаря, +1 веры</td></tr><tr><td><code>/religion where</code></td><td>список алтарей на сервере</td></tr><tr><td><code>/t religion add &lt;вера&gt;</code></td><td>сделать веру государственной (мэр)</td></tr><tr><td><code>/t religion drop</code></td><td>отказаться от государственной (мэр)</td></tr><tr><td><code>/t set altar</code></td><td>поставить алтарь города (мэр)</td></tr></tbody></table>
+<hr/>
+<h2>Частые вопросы</h2>
+<p><strong>Мэр принял религию — мне обязательно в неё?</strong>
+Нет. Государственная религия влияет только на цены ритуалов у алтаря этого города.
+Верите вы во что хотите.</p>
+<p><strong>Можно ходить к чужим алтарям?</strong>
+Да, и часто это единственный вариант: Храм 3 уровня есть далеко не у всех. За чужой
+государственной религией цена будет выше на 30%.</p>
+<p><strong>Я сменил веру и потерял 60 веры. Это баг?</strong>
+Нет, так и задумано. Смена обнуляет накопленное — иначе выгодно было бы прыгать между
+религиями за разовыми бонусами.</p>
+<p><strong>Большой ритуал не проводится, хотя рядом трое.</strong>
+Считаются только <strong>единоверцы</strong> — люди вашей же религии, и только в 12 блоках от алтаря.</p></article><h2>Другие статьи</h2><ul><li><a href="/wiki">О сервере</a></li><li><a href="/wiki/start">Первые шаги</a></li><li><a href="/wiki/economy">Экономика и валюты</a></li><li><a href="/wiki/jobs">Работы</a></li><li><a href="/wiki/trade">Торговля</a></li><li><a href="/wiki/towns">Города</a></li><li><a href="/wiki/levels">Уровни города</a></li><li><a href="/wiki/buildings">Здания</a></li><li><a href="/wiki/nations">Нации</a></li><li><a href="/wiki/war">Войны</a></li><li><a href="/wiki/war-rules">Правила войн</a></li><li><a href="/wiki/prison">Каторга и плен</a></li><li><a href="/wiki/ideology">Идеологии</a></li><li><a href="/wiki/religion">Религии</a></li><li><a href="/wiki/caravans">Обозы</a></li><li><a href="/wiki/wonders">Чудеса света</a></li><li><a href="/wiki/minions">Миньоны</a></li><li><a href="/wiki/crafts">Кастомные крафты</a></li><li><a href="/wiki/fishing">Рыбалка</a></li><li><a href="/wiki/mine">Шахта на спавне</a></li><li><a href="/wiki/apiary">Пасеки и мёд</a></li><li><a href="/wiki/brewing">Алковарка</a></li><li><a href="/wiki/shaitan">Шайтан</a></li><li><a href="/wiki/events">Ивенты</a></li><li><a href="/wiki/pvp">PvP</a></li><li><a href="/wiki/extras">Прочие механики</a></li><li><a href="/wiki/donate">Привилегии</a></li><li><a href="/wiki/commands">Справочник команд</a></li><li><a href="/wiki/faq">Частые вопросы</a></li><li><a href="/wiki/rules">Правила сервера</a></li></ul></div></div>
+  </body>
+</html>

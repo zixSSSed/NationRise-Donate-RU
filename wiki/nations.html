@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    
+    <meta name="theme-color" content="#0d0a14" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-Bj0Sstpt.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DqWdHg3M.css">
+      <title>Нации — вики NationRise</title>
+    <meta name="description" content="Нация — это союз городов под одним флагом, со столицей и общей дипломатией. Национальные войны пока отключены — воюют города." />
+    <link rel="canonical" href="https://nationrise.space/wiki/nations" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="NationRise" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Нации — вики NationRise" />
+    <meta property="og:description" content="Нация — это союз городов под одним флагом, со столицей и общей дипломатией. Национальные войны пока отключены — воюют города." />
+    <meta property="og:url" content="https://nationrise.space/wiki/nations" />
+    <meta property="og:image" content="https://nationrise.space/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"><div class="seo-static"><nav><a href="/">Главная</a> · <a href="/wiki">Вики</a> · <a href="/shop">Магазин</a> · <a href="/check">Проверка на читы</a></nav><article><h1>Нации</h1>
+<p>Нация — это союз городов под одним флагом, со столицей и общей дипломатией. Национальные войны пока отключены — воюют города.</p>
+<h2>Создание</h2>
+<pre><code>/n create &lt;название&gt;
+</code></pre>
+<p>Стоит <strong>50 монет</strong> из банка города-столицы. Нужен построенный <strong>Дворец нации</strong>.
+Город, который основал нацию, становится столицей — на карте BlueMap он помечен короной.</p>
+<h2>Вступление и выход</h2>
+<pre><code>/n invite &lt;город&gt;     пригласить город (лидер нации)
+/n join &lt;нация&gt;       принять приглашение (мэр города)
+/n leave              выйти из нации (мэр города)
+/n kick &lt;город&gt;       исключить город (лидер)
+</code></pre>
+<h2>Управление</h2>
+<table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>/n</code></td><td>меню нации</td></tr><tr><td><code>/n info</code></td><td>сводка: столица, города, союзы, войны</td></tr><tr><td><code>/n rename &lt;имя&gt;</code></td><td>переименовать (50 монет)</td></tr><tr><td><code>/n color &lt;hex&gt;</code></td><td>цвет нации в чате, табе и на карте</td></tr><tr><td><code>/n set tag &lt;ТЕГ&gt;</code></td><td>тег нации — 2–5 латинских букв или цифр: <code>[TAG]</code> в чате и над головой вместо «нация • город»; снять — <code>/n set tag off</code></td></tr><tr><td><code>/n capital &lt;город&gt;</code></td><td>сменить столицу</td></tr><tr><td><code>/nc &lt;текст&gt;</code></td><td>чат нации</td></tr><tr><td><code>/n fly</code></td><td>полёт по всей территории нации (ранг Октавиан)</td></tr></tbody></table>
+<p>Цвет нации подставляется в чат перед названием города — так видно, кто с кем.</p>
+<h2>Дипломатия</h2>
+<p>Ведётся через здание <strong>Дипмиссия</strong>.</p>
+<p><strong>Пакты о ненападении.</strong> Города предлагают друг другу пакт; пока он в силе, война невозможна.</p>
+<p><strong>Альянсы.</strong> Союзные нации не могут воевать друг с другом и видят друг друга как своих
+в PvP-проверках.</p>
+<p><strong>Враги.</strong> Объявление вражды открывает PvP между членами наций <strong>вне городов</strong>.</p>
+<p><strong>PvP между городами без наций</strong></p>
+<p>Флаг «враг» работает на уровне <strong>наций</strong>. Два города без наций могут воевать
+только через <a href="/wiki/war">объявление войны</a> — вражды между ними не бывает.</p>
+<h2>Санкции</h2>
+<p>Нация может наложить на чужой город экономические санкции:</p>
+<ul>
+<li><strong>запрет торговли</strong> — их жители не могут покупать ваши лоты на аукционе</li>
+<li>прочие ограничения по договорённости</li>
+</ul>
+<p>Смотреть свои: <code>/t</code> → «Санкции».</p>
+<h2>Дань</h2>
+<p>Побеждённый в войне город может стать <strong>марионеткой</strong> и платить дань победителю —
+<strong>0.5 монеты в день</strong> с города. Марионетка сохраняет мэра и территорию, но кормит сюзерена.</p>
+<p>Подробно: <a href="/wiki/war#-%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D1%8B-%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B">Войны → Исходы</a>.</p>
+<h2>Что даёт нация</h2>
+<ul>
+<li>общий чат и координация</li>
+<li>престиж и место на карте</li>
+<li><code>/n fly</code> для Октавианов — полёт по всей территории нации</li>
+<li>дипломатический вес: с большой нацией меньше желающих связываться</li>
+</ul></article><h2>Другие статьи</h2><ul><li><a href="/wiki">О сервере</a></li><li><a href="/wiki/start">Первые шаги</a></li><li><a href="/wiki/economy">Экономика и валюты</a></li><li><a href="/wiki/jobs">Работы</a></li><li><a href="/wiki/trade">Торговля</a></li><li><a href="/wiki/towns">Города</a></li><li><a href="/wiki/levels">Уровни города</a></li><li><a href="/wiki/buildings">Здания</a></li><li><a href="/wiki/nations">Нации</a></li><li><a href="/wiki/war">Войны</a></li><li><a href="/wiki/war-rules">Правила войн</a></li><li><a href="/wiki/prison">Каторга и плен</a></li><li><a href="/wiki/ideology">Идеологии</a></li><li><a href="/wiki/religion">Религии</a></li><li><a href="/wiki/caravans">Обозы</a></li><li><a href="/wiki/wonders">Чудеса света</a></li><li><a href="/wiki/minions">Миньоны</a></li><li><a href="/wiki/crafts">Кастомные крафты</a></li><li><a href="/wiki/fishing">Рыбалка</a></li><li><a href="/wiki/mine">Шахта на спавне</a></li><li><a href="/wiki/apiary">Пасеки и мёд</a></li><li><a href="/wiki/brewing">Алковарка</a></li><li><a href="/wiki/shaitan">Шайтан</a></li><li><a href="/wiki/events">Ивенты</a></li><li><a href="/wiki/pvp">PvP</a></li><li><a href="/wiki/extras">Прочие механики</a></li><li><a href="/wiki/donate">Привилегии</a></li><li><a href="/wiki/commands">Справочник команд</a></li><li><a href="/wiki/faq">Частые вопросы</a></li><li><a href="/wiki/rules">Правила сервера</a></li></ul></div></div>
+  </body>
+</html>
