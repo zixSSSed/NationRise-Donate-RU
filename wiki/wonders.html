@@ -13,8 +13,12 @@
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-DV9CG0C5.js"></script>
+    <!-- Шрифты не держат показ страницы: если Google отвечает медленно, текст сразу виден системным шрифтом -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" /></noscript>
+    <style>html,body{margin:0;background:#131117;color:#eeeaf2}#root:empty{min-height:100vh}</style>
+    <script type="module" crossorigin src="/assets/index-C6aofu4n.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DkSohCxO.css">
       <title>Чудеса света — вики NationRise</title>
     <meta name="description" content="Самые дорогие постройки в игре. Чудо строит город целиком, а не мэр из банка: ресурсы скидывают жители, и имена трёх главных вкладчиков остаются при чуде…" />
