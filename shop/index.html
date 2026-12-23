@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#131117" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Шрифты лежат на сайте (открытая лицензия OFL): посетитель не ходит за ними в Google, и текст не ждёт чужой сервер -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-cyr.woff2" crossorigin />
+    <style>html,body{margin:0;background:#131117;color:#eeeaf2}#root:empty{min-height:100vh}</style>
+    <script type="module" crossorigin src="/assets/index-6rWjjabG.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BAO2y9LS.css">
+    <title>Магазин привилегий — NationRise</title>
+    <meta name="description" content="Привилегии, кейсы, райзики и наборы для Minecraft-сервера NationRise. Оплата картой и через СБП, товар приходит на ник автоматически." />
+    <link rel="canonical" href="https://nationrise.space/shop" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NationRise" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Магазин привилегий — NationRise" />
+    <meta property="og:description" content="Привилегии, кейсы, райзики и наборы для Minecraft-сервера NationRise. Оплата картой и через СБП, товар приходит на ник автоматически." />
+    <meta property="og:url" content="https://nationrise.space/shop" />
+    <meta property="og:image" content="https://nationrise.space/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="modulepreload" crossorigin href="/assets/Shop-iFfjvjmZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-3tfaPhd-.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-down-BgVT3M-E.js">
+  </head>
+  <body>
+    <div id="root"></div>
+    <div class="seo-static"><div class="page-bg"></div><header class="header"><div class="container"><a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">NationRise</a><nav class="nav" aria-label="Разделы сайта"><a href="/"><span>Главная</span></a><a href="/map"><span>Карта</span></a><a href="/wiki"><span>Вики</span></a><a href="/shop" class="active"><span class="nav-active"></span><span>Магазин</span></a><a href="/check"><span>Проверка</span></a><a href="/slay"><span>Слей</span></a><a href="/admin"><span>Персонал</span></a></nav></div></header><main><div class="page-top"><div class="container"><div class="shop-head"><div><h1 class="h-lg">Магазин</h1><p class="lead">Оплата картой или через СБП. Товар выдаётся на ник автоматически</p></div></div>
+<p class="text2">Привилегии, кейсы, райзики и наборы для сервера mc.nationrise.space.</p></div></div></main></div>
+    <script>(function swap() {
+  const page = document.querySelector(".seo-static"), root = document.getElementById("root");
+  const note = page.querySelector("[data-until]");
+  if (note && Date.now() > Date.parse(note.dataset.until)) note.remove();
+  let id = location.hash.slice(1), left = 60, top = 0;
+  try { id = decodeURIComponent(id); } catch { /* адрес обрезан */ }
+  const part = (box) => id && [...box.querySelectorAll("h2[id],h3[id]")].find((h) => h.id === id);
+  const mine = part(page);
+  if (mine) mine.scrollIntoView({ behavior: "instant" });
+  const line = () => {
+    const live = mine && part(root);
+    if (live) page.style.top = (top += live.getBoundingClientRect().top - mine.getBoundingClientRect().top) + "px";
+    return live;
+  };
+  const seen = (e) => { for (; e && e !== root; e = e.parentElement) if (getComputedStyle(e).opacity < 0.99) return false; return true; };
+  addEventListener("scroll", line);
+  (function tick() {
+    const main = root.querySelector("main");
+    const h = line() || root.querySelector("main h1") || root.querySelector("main h2,main canvas,main input,main button");
+    if ((h && seen(h)) || (main && main.textContent && !--left)) { removeEventListener("scroll", line); page.remove(); }
+    else setTimeout(tick, mine ? 16 : 50);
+  })();
+})()</script>
+  </body>
+</html>

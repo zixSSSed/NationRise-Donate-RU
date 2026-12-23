@@ -3,24 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    
-    <meta name="theme-color" content="#0d0a14" />
+    <meta name="theme-color" content="#131117" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Шрифты не держат показ страницы: если Google отвечает медленно, текст сразу виден системным шрифтом -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- Шрифты лежат на сайте (открытая лицензия OFL): посетитель не ходит за ними в Google, и текст не ждёт чужой сервер -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-cyr.woff2" crossorigin />
     <style>html,body{margin:0;background:#131117;color:#eeeaf2}#root:empty{min-height:100vh}</style>
-    <script type="module" crossorigin src="/assets/index-D5AdFav2.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DMgPnldi.css">
-      <title>NationRise — Minecraft-сервер с городами, нациями и войнами</title>
+    <script type="module" crossorigin src="/assets/index-6rWjjabG.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BAO2y9LS.css">
+    <title>NationRise — Minecraft-сервер с городами, нациями и войнами</title>
     <meta name="description" content="NationRise — Minecraft-сервер с городами, нациями и войнами. Основывай город, вступай в нацию, торгуй на живой бирже, строй чудеса света и воюй за землю. IP: mc.nationrise.space" />
     <link rel="canonical" href="https://nationrise.space/" />
     <meta property="og:type" content="website" />
@@ -36,10 +30,40 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nationrise.space/#org","name":"NationRise","url":"https://nationrise.space/","logo":"https://nationrise.space/icon-512.png","sameAs":["https://discord.gg/nationrise","https://t.me/NationRiseMine"]},{"@type":"WebSite","@id":"https://nationrise.space/#site","name":"NationRise","url":"https://nationrise.space/","inLanguage":"ru","publisher":{"@id":"https://nationrise.space/#org"}}]}</script>
   </head>
   <body>
-    <div id="root"><div class="seo-static"><nav><a href="/">Главная</a> · <a href="/map">Карта мира</a> · <a href="/wiki">Вики</a> · <a href="/shop">Магазин</a> · <a href="/check">Проверка на читы</a> · <a href="/slay">Слей</a></nav><h1>NationRise — Minecraft-сервер с городами, нациями и войнами</h1>
-<p>Основывай город, вступай в нацию, торгуй на живой бирже, развивай экономику, строй чудеса света и воюй за землю.
+    <div id="root"></div>
+    <div class="seo-static"><div class="page-bg"></div><header class="header"><div class="container"><a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">NationRise</a><nav class="nav" aria-label="Разделы сайта"><a href="/" class="active"><span class="nav-active"></span><span>Главная</span></a><a href="/map"><span>Карта</span></a><a href="/wiki"><span>Вики</span></a><a href="/shop"><span>Магазин</span></a><a href="/check"><span>Проверка</span></a><a href="/slay"><span>Слей</span></a><a href="/admin"><span>Персонал</span></a></nav></div></header><main><section class="hero"><div class="container hero-grid"><div class="hero-text">
+<p class="h-xl" style="margin:0">Свой город<br>на&nbsp;карте Земли</p>
+<p class="lead">Приватишь землю, собираешь налоги и строишь здания. Города объединяются в нации, торгуют на бирже и воюют за чанки соседей.</p>
+<div class="hero-actions"><span class="btn btn-gold ip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="mono">mc.nationrise.space</span></span><a class="btn btn-ghost" href="/wiki/start">Как начать</a></div>
+<p class="hero-note" data-until="2026-12-26T15:30:00+03:00"><b>Сервер откроется 26 декабря</b> около 15:30 по Москве. Это новый сезон: чистая карта, города начинаются с нуля.</p>
+</div></div></section>
+<section class="section"><div class="container wiki-home"><h1 class="h-lg">NationRise — Minecraft-сервер с городами, нациями и войнами</h1>
+<p class="lead" style="margin-top:12px">Основывай город, вступай в нацию, торгуй на живой бирже, развивай экономику, строй чудеса света и воюй за землю.
 Рейды, осады, рыбалка, шахта, миньоны, пасеки, ивенты каждый день. IP сервера: <b>mc.nationrise.space</b></p>
-<h2>Вики сервера</h2><ul><li><a href="/wiki">О сервере</a></li><li><a href="/wiki/start">Первые шаги</a></li><li><a href="/wiki/economy">Экономика и валюты</a></li><li><a href="/wiki/jobs">Работы</a></li><li><a href="/wiki/trade">Торговля</a></li><li><a href="/wiki/towns">Города</a></li><li><a href="/wiki/levels">Уровни города</a></li><li><a href="/wiki/buildings">Здания</a></li><li><a href="/wiki/nations">Нации</a></li><li><a href="/wiki/war">Войны</a></li><li><a href="/wiki/war-rules">Правила войн</a></li><li><a href="/wiki/prison">Каторга и плен</a></li><li><a href="/wiki/ideology">Идеологии</a></li><li><a href="/wiki/religion">Религии</a></li><li><a href="/wiki/caravans">Обозы</a></li><li><a href="/wiki/wonders">Чудеса света</a></li><li><a href="/wiki/minions">Миньоны</a></li><li><a href="/wiki/crafts">Кастомные крафты</a></li><li><a href="/wiki/fishing">Рыбалка</a></li><li><a href="/wiki/mine">Шахта на спавне</a></li><li><a href="/wiki/apiary">Пасеки и мёд</a></li><li><a href="/wiki/brewing">Алковарка</a></li><li><a href="/wiki/shaitan">Шайтан</a></li><li><a href="/wiki/events">Ивенты</a></li><li><a href="/wiki/pvp">PvP</a></li><li><a href="/wiki/extras">Прочие механики</a></li><li><a href="/wiki/donate">Привилегии</a></li><li><a href="/wiki/commands">Справочник команд</a></li><li><a href="/wiki/faq">Частые вопросы</a></li><li><a href="/wiki/rules">Правила сервера</a></li></ul>
-<p><a href="/shop">Магазин привилегий</a> · <a href="https://discord.gg/nationrise">Discord</a> · <a href="https://t.me/NationRiseMine">Telegram</a></p></div></div>
+<section class="wiki-index"><h2>Начало</h2><div class="wiki-list"><a class="wiki-card" href="/wiki/about"><b>О сервере</b><span>Что это за сервер и из чего состоит игра</span></a><a class="wiki-card" href="/wiki/start"><b>Первые шаги</b><span>Первый день по шагам: от входа до своего города</span></a><a class="wiki-card" href="/wiki/economy"><b>Экономика и валюты</b><span>Монеты и райзики, банк города, налоги и содержание</span></a><a class="wiki-card" href="/wiki/jobs"><b>Работы</b><span>Профессии, их уровни и сколько за них платят</span></a><a class="wiki-card" href="/wiki/trade"><b>Торговля</b><span>Скупщик, аукцион, магазин сервера и лавки игроков</span></a></div></section><section class="wiki-index"><h2>Город и нация</h2><div class="wiki-list"><a class="wiki-card" href="/wiki/towns"><b>Города</b><span>Как основать город, приватить землю и раздать участки</span></a><a class="wiki-card" href="/wiki/levels"><b>Уровни города</b><span>Что нужно для каждого уровня и что он открывает</span></a><a class="wiki-card" href="/wiki/buildings"><b>Здания</b><span>Какие здания бывают, сколько стоят и что дают</span></a><a class="wiki-card" href="/wiki/nations"><b>Нации</b><span>Союзы городов: столица, дипломатия, санкции и дань</span></a><a class="wiki-card" href="/wiki/war"><b>Войны</b><span>Объявление, подготовка, бой на очки и флаги, исход</span></a><a class="wiki-card" href="/wiki/war-rules"><b>Правила войн</b><span>За что наказывают во время войны</span></a><a class="wiki-card" href="/wiki/prison"><b>Каторга и плен</b><span>Как взять в плен, получить выкуп и как выбраться</span></a></div></section><section class="wiki-index"><h2>Развитие города</h2><div class="wiki-list"><a class="wiki-card" href="/wiki/ideology"><b>Идеологии</b><span>Чем живёт город при каждой идеологии</span></a><a class="wiki-card" href="/wiki/religion"><b>Религии</b><span>Вера игрока, алтарь, ритуалы и благословения</span></a><a class="wiki-card" href="/wiki/caravans"><b>Обозы</b><span>Торговля между городами и грабёж на дороге</span></a><a class="wiki-card" href="/wiki/wonders"><b>Чудеса света</b><span>Самые дорогие постройки: что нужно и что дают</span></a></div></section><section class="wiki-index"><h2>Автоматизация</h2><div class="wiki-list"><a class="wiki-card" href="/wiki/minions"><b>Миньоны</b><span>Рабочие, которые добывают ресурсы за тебя</span></a><a class="wiki-card" href="/wiki/crafts"><b>Кастомные крафты</b><span>Рецепты, которых нет в обычном верстаке</span></a></div></section><section class="wiki-index"><h2>Занятия</h2><div class="wiki-list"><a class="wiki-card" href="/wiki/fishing"><b>Рыбалка</b><span>Редкости рыбы, снасти, наживка и турниры</span></a><a class="wiki-card" href="/wiki/mine"><b>Шахта на спавне</b><span>Жетоны без риска: уровни, пропуска и награды</span></a><a class="wiki-card" href="/wiki/apiary"><b>Пасеки и мёд</b><span>Какие цветы сажать, сорта мёда и медовухи</span></a><a class="wiki-card" href="/wiki/brewing"><b>Алковарка</b><span>Котёл, бочка и перегонный куб: как сварить напиток</span></a><a class="wiki-card" href="/wiki/shaitan"><b>Шайтан</b><span>Меняла опыта: бутыльки, очки и его лавка</span></a><a class="wiki-card" href="/wiki/events"><b>Ивенты</b><span>Боссы, Королевская битва, TNT Run и расписание</span></a><a class="wiki-card" href="/wiki/pvp"><b>PvP</b><span>Где можно драться, боевой режим, дуэли и контракты</span></a><a class="wiki-card" href="/wiki/extras"><b>Прочие механики</b><span>Лифты, титулы, картины по ссылке, защита аккаунта</span></a></div></section><section class="wiki-index"><h2>Справка</h2><div class="wiki-list"><a class="wiki-card" href="/wiki/donate"><b>Привилегии</b><span>Что даёт каждая привилегия, киты и кейсы</span></a><a class="wiki-card" href="/wiki/commands"><b>Справочник команд</b><span>Все команды по разделам</span></a><a class="wiki-card" href="/wiki/faq"><b>Частые вопросы</b><span>Короткие ответы на частые проблемы</span></a><a class="wiki-card" href="/wiki/rules"><b>Правила сервера</b><span>Что запрещено и какое за это наказание</span></a></div></section>
+<p><a href="/shop">Магазин привилегий</a> · <a href="https://discord.gg/nationrise">Discord</a> · <a href="https://t.me/NationRiseMine">Telegram</a></p></div></section></main></div>
+    <script>(function swap() {
+  const page = document.querySelector(".seo-static"), root = document.getElementById("root");
+  const note = page.querySelector("[data-until]");
+  if (note && Date.now() > Date.parse(note.dataset.until)) note.remove();
+  let id = location.hash.slice(1), left = 60, top = 0;
+  try { id = decodeURIComponent(id); } catch { /* адрес обрезан */ }
+  const part = (box) => id && [...box.querySelectorAll("h2[id],h3[id]")].find((h) => h.id === id);
+  const mine = part(page);
+  if (mine) mine.scrollIntoView({ behavior: "instant" });
+  const line = () => {
+    const live = mine && part(root);
+    if (live) page.style.top = (top += live.getBoundingClientRect().top - mine.getBoundingClientRect().top) + "px";
+    return live;
+  };
+  const seen = (e) => { for (; e && e !== root; e = e.parentElement) if (getComputedStyle(e).opacity < 0.99) return false; return true; };
+  addEventListener("scroll", line);
+  (function tick() {
+    const main = root.querySelector("main");
+    const h = line() || root.querySelector("main h1") || root.querySelector("main h2,main canvas,main input,main button");
+    if ((h && seen(h)) || (main && main.textContent && !--left)) { removeEventListener("scroll", line); page.remove(); }
+    else setTimeout(tick, mine ? 16 : 50);
+  })();
+})()</script>
   </body>
 </html>

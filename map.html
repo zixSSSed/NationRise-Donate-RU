@@ -3,24 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    
-    <meta name="theme-color" content="#0d0a14" />
+    <meta name="theme-color" content="#131117" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Шрифты не держат показ страницы: если Google отвечает медленно, текст сразу виден системным шрифтом -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- Шрифты лежат на сайте (открытая лицензия OFL): посетитель не ходит за ними в Google, и текст не ждёт чужой сервер -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-cyr.woff2" crossorigin />
     <style>html,body{margin:0;background:#131117;color:#eeeaf2}#root:empty{min-height:100vh}</style>
-    <script type="module" crossorigin src="/assets/index-D5AdFav2.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DMgPnldi.css">
-      <title>Карта мира — NationRise</title>
+    <script type="module" crossorigin src="/assets/index-6rWjjabG.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BAO2y9LS.css">
+    <title>Карта мира — NationRise</title>
     <meta name="description" content="Карта мира сервера NationRise: города и нации игроков, их территории, мэры, чудеса света и Discord. Глобус разворачивается в карту, поиск по городам и нациям." />
     <link rel="canonical" href="https://nationrise.space/map" />
     <meta property="og:type" content="website" />
@@ -33,8 +27,36 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="modulepreload" crossorigin href="/assets/MapPage-EEl-fT3r.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-3tfaPhd-.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-M0--kDzg.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-ctKqzm-X.js">
   </head>
   <body>
-    <div id="root"><div class="seo-static"><nav><a href="/">Главная</a> · <a href="/map">Карта мира</a> · <a href="/wiki">Вики</a> · <a href="/shop">Магазин</a> · <a href="/check">Проверка на читы</a> · <a href="/slay">Слей</a></nav><h1>Карта мира NationRise</h1><p>Города и нации игроков на карте мира: территории, мэры, жители, чудеса света и ссылки на Discord городов и наций. Живая 3D-карта — map.nationrise.space.</p></div></div>
+    <div id="root"></div>
+    <div class="seo-static"><div class="page-bg"></div><header class="header"><div class="container"><a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">NationRise</a><nav class="nav" aria-label="Разделы сайта"><a href="/"><span>Главная</span></a><a href="/map" class="active"><span class="nav-active"></span><span>Карта</span></a><a href="/wiki"><span>Вики</span></a><a href="/shop"><span>Магазин</span></a><a href="/check"><span>Проверка</span></a><a href="/slay"><span>Слей</span></a><a href="/admin"><span>Персонал</span></a></nav></div></header><main><div class="page-top"><div class="container"><h1 class="h-lg">Карта мира</h1><p class="lead" style="margin-top:12px">Города и нации игроков на карте мира: территории, мэры, жители, чудеса света и ссылки на Discord городов и наций.</p></div></div></main></div>
+    <script>(function swap() {
+  const page = document.querySelector(".seo-static"), root = document.getElementById("root");
+  const note = page.querySelector("[data-until]");
+  if (note && Date.now() > Date.parse(note.dataset.until)) note.remove();
+  let id = location.hash.slice(1), left = 60, top = 0;
+  try { id = decodeURIComponent(id); } catch { /* адрес обрезан */ }
+  const part = (box) => id && [...box.querySelectorAll("h2[id],h3[id]")].find((h) => h.id === id);
+  const mine = part(page);
+  if (mine) mine.scrollIntoView({ behavior: "instant" });
+  const line = () => {
+    const live = mine && part(root);
+    if (live) page.style.top = (top += live.getBoundingClientRect().top - mine.getBoundingClientRect().top) + "px";
+    return live;
+  };
+  const seen = (e) => { for (; e && e !== root; e = e.parentElement) if (getComputedStyle(e).opacity < 0.99) return false; return true; };
+  addEventListener("scroll", line);
+  (function tick() {
+    const main = root.querySelector("main");
+    const h = line() || root.querySelector("main h1") || root.querySelector("main h2,main canvas,main input,main button");
+    if ((h && seen(h)) || (main && main.textContent && !--left)) { removeEventListener("scroll", line); page.remove(); }
+    else setTimeout(tick, mine ? 16 : 50);
+  })();
+})()</script>
   </body>
 </html>
