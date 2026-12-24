@@ -12,7 +12,7 @@
     <!-- Шрифты лежат на сайте (открытая лицензия OFL): посетитель не ходит за ними в Google, и текст не ждёт чужой сервер -->
     <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-cyr.woff2" crossorigin />
     <style>html,body{margin:0;background:#131117;color:#eeeaf2}#root:empty{min-height:100vh}</style>
-    <script type="module" crossorigin src="/assets/index-QGjZALea.js"></script>
+    <script type="module" crossorigin src="/assets/index-CtKl30AL.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BAO2y9LS.css">
     <title>Города — вики NationRise</title>
     <meta name="description" content="Город — основа всего. Он даёт приват территории, банк, работы, здания, склад и место в нации." />
@@ -27,11 +27,11 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="modulepreload" crossorigin href="/assets/Wiki-BHvw4sHd.js">
-    <link rel="modulepreload" crossorigin href="/assets/Inline-T33Zv3D-.js">
-    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-DgmmfuvU.js">
-    <link rel="modulepreload" crossorigin href="/assets/chevron-down-CPA63_hb.js">
-    <link rel="modulepreload" crossorigin href="/assets/wiki-CZWULMu1.js">
+    <link rel="modulepreload" crossorigin href="/assets/Wiki-BConq_gU.js">
+    <link rel="modulepreload" crossorigin href="/assets/Inline-uThfojWb.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-yWTARVQ7.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-down-D7FoN2_j.js">
+    <link rel="modulepreload" crossorigin href="/assets/wiki-ejPoIe18.js">
   </head>
   <body>
     <div id="root"></div>
@@ -52,26 +52,24 @@
 Двадцатый чанк стоит около 2 монет, сотый — около 6, трёхсотый — около 16. Землемерная контора
 удешевляет приват, а чудо <strong>Форт-Нокс</strong> останавливает рост цены совсем.</p>
 <p><strong>Сколько чанков можно:</strong></p>
-<div class="tw"><table><thead><tr><th>Уровень города</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr></thead><tbody><tr><td>Лимит чанков</td><td>60</td><td>150</td><td>300</td><td>600</td><td>1000</td><td>1500</td><td>2200</td></tr></tbody></table></div>
-<p>Плюс <strong>8 чанков за каждого жителя</strong>.
+<div class="tw"><table><thead><tr><th>Уровень города</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr></thead><tbody><tr><td>Лимит чанков</td><td>60</td><td>150</td><td>300</td><td>600</td><td>1000</td><td>1500</td><td>2200</td><td>3000</td></tr></tbody></table></div>
+<p>Плюс <strong>8 чанков за каждого жителя</strong> и <strong>20 за каждый уровень здания «Межевая палата»</strong>.
 Город 3 уровня на 5 жителей: <code>300 + 40 = 340</code> чанков.</p>
 <p><strong>Правила привата:</strong></p>
 <ul>
 <li>новый чанк должен <strong>примыкать</strong> к вашим</li>
 <li>к чужому городу можно приватить <strong>вплотную</strong>, граница в границу</li>
 </ul>
-<p><strong>Буфера между городами больше нет</strong></p>
-<p>Раньше между соседями оставалась ничейная полоса в один чанк — и в неё мог
-заприватиться кто угодно третий. Теперь приватить можно граница в границу.</p>
-<p><strong>Основать</strong> город вплотную по-прежнему нельзя — нужны 3 чанка от чужой земли.</p>
+<p><strong>Основать город вплотную нельзя</strong></p>
+<p>Граница в границу можно только расширяться. Новый город ставят не ближе 3 чанков от
+чужой земли.</p>
 <p><strong>Снять приват нельзя, если на чанке что-то есть:</strong></p>
 <ul>
 <li>это чанк со <strong>спавном города</strong> — сначала <code>/t setspawn</code> в другом месте;</li>
 <li>чанк <strong>закреплён за жителем</strong> — сначала <code>/t chunk evict</code>;</li>
 <li>на чанке лежит <strong>именной участок</strong> — сначала <code>/plot delete &lt;название&gt;</code>.</li>
 </ul>
-<p>Так сделано намеренно: без этих проверок помощник с правом <code>unclaim</code> уводил
-из-под жителя купленный им чанк, а возврат за приват получал сам.</p>
+<p>Это защищает жителей: иначе помощник мог бы снять приват с чанка, который житель уже купил.</p>
 <p>Стоя на чужом чанке внутри города, вы увидите его владельца над хотбаром —
 <code>▪ Ник</code>, а рядом метку именного участка <code>⌂ Ник</code>, если он там есть.</p>
 <p>Яйца, брошенные в чужой чанк (где вы не можете строить), куриц не выводят — закидать чужой
@@ -83,28 +81,30 @@
 там, где вы сами можете строить (игроков — по правилам PvP, враждебных мобов — везде). Вагонетка с
 воронкой помнит, где её поставили, и из сундуков на чужой земле ничего не вытягивает.</p>
 <h2 id="уровни-города">Уровни города</h2>
-<p>Уровней семь. Каждый заметно поднимает лимит чанков и открывает новые здания.
+<p>Уровней восемь. Каждый заметно поднимает лимит чанков и открывает новые здания.
 Со <strong>2 уровня</strong> доступна <a href="/wiki/ideology#%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F">форма правления</a>, с <strong>3 уровня</strong> —
-<a href="/wiki/ideology">идеологии</a> и <a href="/wiki/religion">религии</a>, <strong>7 уровень</strong> — столица со своими зданиями.</p>
+<a href="/wiki/ideology">идеологии</a> и <a href="/wiki/religion">религии</a>, <strong>7 уровень</strong> — столица, <strong>8 уровень</strong> — империя,
+у обоих свои здания.</p>
 <p>Повышение до 6 уровня требует только <strong>денег из банка и ресурсов</strong> — жители, здания,
 территория и возраст города не проверяются. У 7 уровня условия есть: 10 жителей,
-12 зданий, 120 чанков, 14 дней городу.</p>
+12 зданий, 120 чанков, у 8 уровня — 15 жителей, 20 зданий, 200 чанков.</p>
 <p><strong>Полная таблица требований: <a href="/wiki/levels">Уровни города</a>.</strong></p>
 <div class="cmds"><div class="cmd"><code>/t levelup</code></div></div>
 <h2 id="жители-и-роли">Жители и роли</h2>
 <div class="cmds"><div class="cmd"><code>/t invite &lt;ник&gt;</code><span>пригласить</span></div><div class="cmd"><code>/t kick &lt;ник&gt;</code><span>выгнать</span></div><div class="cmd"><code>/t leave</code><span>выйти из города</span></div></div>
 <p><code>/t leave</code> спрашивает подтверждение — блок с кнопками «Покинуть» / «Отмена» висит 30 секунд.
-Опечатка больше не выкидывает из города.</p>
-<div class="tw"><table><thead><tr><th>Роль</th><th>Может</th></tr></thead><tbody><tr><td><strong>Мэр</strong></td><td>всё: приват, банк, здания, война, роли, снос города</td></tr><tr><td><strong>Помощник</strong></td><td>приват, приглашения, склад, здания, таблички каторги</td></tr><tr><td><strong>Житель</strong></td><td>работать, пользоваться складом и зданиями, платить налог</td></tr></tbody></table></div>
-<p>Назначение: <code>/t set assistant &lt;ник&gt;</code>.</p>
+Случайно выйти из города не получится.</p>
+<div class="tw"><table><thead><tr><th>Роль</th><th>Может</th></tr></thead><tbody><tr><td><strong>Мэр</strong></td><td>всё: приват, банк, здания, война, роли, снос города</td></tr><tr><td><strong>Помощник</strong></td><td>почти то же: приват, приглашения, банк, здания, уровень города, каторга. Войну, снос и восстановление города оставляет мэру</td></tr><tr><td><strong>Житель</strong></td><td>работать, пользоваться складом и зданиями, платить налог</td></tr></tbody></table></div>
+<p>Назначить помощника: <code>/t rank promote &lt;ник&gt;</code>, снять: <code>/t rank demote &lt;ник&gt;</code>. Сначала место одно,
+здание «Мэрия» добавляет по три за уровень. Кому что можно, мэр меняет в <code>/t perms</code>.</p>
 <h2 id="спавн-города">Спавн города</h2>
-<div class="cmds"><div class="cmd"><code>/t spawn</code><span>телепорт в город</span></div><div class="cmd"><code>/t set spawn</code><span>задать точку (мэр)</span></div></div>
-<p>Телепорт с задержкой <strong>3 секунды</strong> — движение сбрасывает. В <strong>свой</strong> город — без
-перезарядки, в чужие (например, по приглашению) — раз в 30 секунд.
-Открытый вход в город (<code>/t toggle spawntp</code>) всегда бесплатный — платного телепорта больше нет.</p>
+<div class="cmds"><div class="cmd"><code>/t spawn</code><span>телепорт в город</span></div><div class="cmd"><code>/t set spawn</code><span>задать точку (мэр или помощник)</span></div></div>
+<p>В <strong>свой</strong> город телепорт мгновенный и без перезарядки. В чужой (<code>/t spawn &lt;город&gt;</code>) — с задержкой
+<strong>3 секунды</strong> (движение сбрасывает) и не чаще раза в 30 секунд. Пускать ли чужих, город решает флагом
+<code>/t toggle spawntp</code>. Телепорт всегда бесплатный.</p>
 <h2 id="участки-внутри-города">Участки внутри города</h2>
 <p>Город можно нарезать на участки и раздать/сдать жителям — свои домики со своей защитой.
-Вещей тут две, и они разные — поэтому и команды у них разные.</p>
+Участки бывают двух видов, и команды у них разные.</p>
 <h3 id="чанки-города--t-chunk">Чанки города — <code>/t chunk</code></h3>
 <p>Целая клетка 16×16 внутри города, закреплённая за жителем. Раздаёт мэр или помощник.</p>
 <div class="cmds"><div class="cmd"><code>/t chunk info</code><span>чей чанк под ногами</span></div><div class="cmd"><code>/t chunk give &lt;ник&gt;</code><span>выдать чанк жителю</span></div><div class="cmd"><code>/t chunk evict</code><span>вернуть чанк городу</span></div><div class="cmd"><code>/t chunk forsale &lt;цена&gt;</code><span>выставить на продажу</span></div><div class="cmd"><code>/t chunk claim</code><span>выкупить чанк, на котором стоите</span></div><div class="cmd"><code>/t chunk flags</code><span>флаги этого чанка (меню)</span></div></div>
@@ -121,17 +121,16 @@
 <li>Если у чанка своя настройка PvP, над хотбаром видно <code>⚔ PvP</code> или <code>☮ без PvP</code>.</li>
 <li>Именной участок поверх чанка главнее: на нём действуют флаги из <code>/plot setting</code>.</li>
 </ul>
-<h3 id="именные-участки--plot">Именные участки — <code>/plot</code></h3>
+<h3 id="именные-участки-plot">Именные участки: <code>/plot</code></h3>
 <p>Область произвольного размера (до 64×64) со своими жильцами, флагами, продажей и
 арендой. Нужно здание <strong>Бюро участков</strong>, а сам участок нарезается по чанкам, которые
 уже выданы вам через <code>/t chunk give</code>.</p>
-<div class="cmds"><div class="cmd"><code>/plot wand</code><span>палочка выделения (раз в минуту)</span></div><div class="cmd"><code>/plot create &lt;название&gt;</code><span>создать участок по отмеченным углам</span></div><div class="cmd"><code>/plot inv &lt;ник&gt;</code><span>пустить игрока на участок</span></div><div class="cmd"><code>/plot members</code><span>кто допущен и с какими правами</span></div><div class="cmd"><code>/plot setting</code><span>флаги: PvP, мобы, сундуки, стройка</span></div><div class="cmd"><code>/plot sell &lt;цена&gt;</code><span>продать, /plot rent &lt;цена&gt; — сдать в аренду</span></div></div>
-<p>Пустить кого-то можно только на <strong>именной</strong> участок — на голый чанк города нельзя.
-Зато на именной участок можно позвать даже игрока <strong>из другого города</strong>.</p>
-<p><strong>Раньше всё было в одном /plot</strong></p>
-<p>Команды чанков переехали в <code>/t chunk</code>. Старые (<code>/plot claim</code>, <code>/plot forsale</code>,
-<code>/plot give &lt;ник&gt;</code> и другие) по-прежнему работают и сами подскажут новое имя —
-ничего переучивать срочно не нужно.</p>
+<div class="cmds"><div class="cmd"><code>/plot wand</code><span>палочка выделения (раз в минуту)</span></div><div class="cmd"><code>/plot create &lt;название&gt;</code><span>создать участок по отмеченным углам</span></div><div class="cmd"><code>/plot inv &lt;ник&gt;</code><span>пустить игрока на участок</span></div><div class="cmd"><code>/plot members</code><span>кто допущен и с какими правами</span></div><div class="cmd"><code>/plot setting</code><span>флаги: PvP, мобы, сундуки, стройка</span></div><div class="cmd"><code>/plot sell &lt;цена&gt;</code><span>продать</span></div><div class="cmd"><code>/plot rent &lt;цена&gt;</code><span>сдать в аренду, цена за день</span></div></div>
+<p>На <strong>именной</strong> участок можно позвать кого угодно, даже игрока <strong>из другого города</strong>.
+На свои обычные чанки зовут через <code>/t friend</code> (ниже).</p>
+<p><strong>Старые команды /plot</strong></p>
+<p>Команды чанков теперь в <code>/t chunk</code>. Старые (<code>/plot claim</code>, <code>/plot forsale</code>,
+<code>/plot give &lt;ник&gt;</code> и другие) тоже работают и подсказывают новое имя.</p>
 <h3 id="траст--доступ-к-сундукам-без-вступления-в-город">Траст — доступ к сундукам без вступления в город</h3>
 <p>Если человек не житель, но ему нужен доступ к сундукам города — не обязательно брать
 его в состав:</p>
@@ -140,12 +139,11 @@
 <div class="tw"><table><thead><tr><th>Уровень</th><th>Что открывает</th></tr></thead><tbody><tr><td><code>chests</code> <em>(по умолчанию)</em></td><td>сундуки, бочки, печи и двери — взять и положить, но не строить</td></tr><tr><td><code>all</code></td><td>то же плюс <strong>строить и ломать</strong></td></tr></tbody></table></div>
 <div class="cmds"><div class="cmd"><code>/t trust add &lt;ник&gt; all</code><span>полный доступ</span></div></div>
 <p>Двери входят уже в нижний уровень: сундук за закрытой дверью всё равно недосягаем.</p>
-<p>Траст действует на <strong>всю землю города</strong>, включая чанки, закреплённые за жителями. Не
-действует он только на <a href="#%D0%B8%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B8--plot">именные участки</a> <code>/plot</code> — туда владелец зовёт
-сам через <code>/plot inv</code>. Выдают траст мэр и помощник (настраивается в <code>/t perms</code>).</p>
+<p>Траст действует на <strong>общую землю города</strong>. Чанк, закреплённый за жителем, открывает сам житель через
+<code>/t friend</code>, а <a href="#%D0%B8%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B8-plot">именной участок</a> — его владелец через <code>/plot inv</code>. Выдают траст
+мэр и помощник (настраивается в <code>/t perms</code>).</p>
 <h3 id="друзья--доступ-к-своим-чанкам">Друзья — доступ к своим чанкам</h3>
-<p>Траст выдаёт мэр и сразу на весь город. Если нужно пустить приятеля только к себе на
-базу, спрашивать мэра не надо:</p>
+<p>Личные чанки траст не открывает. Чтобы пустить приятеля к себе на базу, спрашивать мэра не надо:</p>
 <div class="cmds"><div class="cmd"><code>/t friend add &lt;ник&gt; [chests|all]</code><span>пустить на свои чанки</span></div><div class="cmd"><code>/t friend remove &lt;ник&gt;</code><span>убрать</span></div><div class="cmd"><code>/t friend list</code><span>кто в списке</span></div></div>
 <p>Уровни те же, что у траста. Список привязан к вам, а не к конкретной клетке: он сразу
 действует на <strong>все ваши чанки</strong>, включая те, которые вы получите позже. Больше десяти
@@ -153,16 +151,19 @@
 <p><code>/t chunk invite</code> делает то же самое — это просто другое имя для <code>/t friend add</code>.</p>
 <h2 id="аутпосты">Аутпосты</h2>
 <p>Отдельный кусок территории вдали от основного города — шахта, порт, форпост.
-Открывается кнопкой «Аутпосты» в <code>/t</code>.</p>
+Нужно здание <strong>Гарнизон</strong>: на 1 уровне один аутпост, на 2 — два, с 3 уровня сколько угодно.</p>
+<div class="cmds"><div class="cmd"><code>/t set outpost &lt;название&gt;</code><span>поставить на свободном чанке, где стоите</span></div><div class="cmd"><code>/t outpost &lt;название&gt;</code><span>телепорт на аутпост</span></div></div>
+<p>Чанк приватится сразу, по обычной цене. Список аутпостов: <code>/t</code> → «Аутпосты».</p>
 <h2 id="склад">Склад</h2>
-<p>Общий склад города: 9 / 18 / 27 слотов по уровням здания «Склад».
-Сюда же можно направить воронки и миньонов.</p>
+<p>Общий склад города: <code>/t inv</code>. Это страницы по 45 слотов: первая есть у любого города, каждый уровень
+здания «Склад» добавляет ещё одну, всего до пяти. Сюда же складывают добычу
+<a href="/wiki/minions">миньоны</a> с 7 уровня, если вставить им складскую накладную.</p>
 <h2 id="руины-и-снос">Руины и снос</h2>
 <p>Не заплатили содержание — город становится <strong>руинами</strong> (защита снята), потом сносится.
 Подробно: <a href="/wiki/economy#%D1%81%D0%BE%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0">Экономика → Содержание</a>.</p>
 <p>Добровольно удалить город: <code>/t delete</code> (только мэр, подтверждение).</p>
 <h2 id="полезные-команды">Полезные команды</h2>
-<div class="tw"><table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>/t</code></td><td>главное меню города</td></tr><tr><td><code>/t info</code></td><td>сводка: уровень, банк, жители, чанки</td></tr><tr><td><code>/t jobs</code></td><td>работы и профессии</td></tr><tr><td><code>/t build</code></td><td>здания</td></tr><tr><td><code>/t deposit &lt;сумма&gt;</code> · <code>/t deposit all</code></td><td>положить в банк сумму или все монеты с рук</td></tr><tr><td><code>/t withdraw &lt;сумма&gt;</code></td><td>снять из банка</td></tr><tr><td><code>/t set name &lt;имя&gt;</code></td><td>переименовать (20 монет)</td></tr><tr><td><code>/t set buyertax &lt;0–50&gt;</code></td><td>налог со скупщика: этот % с каждой продажи жителя скупщику уходит в банк города</td></tr><tr><td><code>/t restore</code></td><td>восстановить из руин (400 райзиков)</td></tr><tr><td><code>/t gov</code></td><td>форма правления и идеология: обе оси и итоговые множители</td></tr><tr><td><code>/t minion</code></td><td>ваши миньоны; <code>/t minion trust &lt;ник&gt;</code> — пустить друга к ним; <code>/t minion list</code> — где стоят и лимиты</td></tr><tr><td><code>/t online [город]</code></td><td>кто из жителей в сети — своего или любого города</td></tr><tr><td><code>/tc &lt;текст&gt;</code></td><td>чат города</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>/t</code></td><td>главное меню города</td></tr><tr><td><code>/t info</code></td><td>сводка: уровень, банк, жители, чанки</td></tr><tr><td><code>/t jobs</code></td><td>работы и профессии</td></tr><tr><td><code>/t build</code></td><td>здания</td></tr><tr><td><code>/t deposit &lt;сумма&gt;</code> · <code>/t deposit all</code></td><td>положить в банк сумму или все монеты с рук</td></tr><tr><td><code>/t withdraw &lt;сумма&gt;</code></td><td>снять из банка</td></tr><tr><td><code>/t set name &lt;имя&gt;</code></td><td>переименовать (20 монет)</td></tr><tr><td><code>/t set buyertax &lt;0–50&gt;</code></td><td>налог со скупщика: этот % с каждой продажи жителя скупщику уходит в банк города</td></tr><tr><td><code>/t restore</code></td><td>восстановить из руин (400 райзиков)</td></tr><tr><td><code>/t gov</code></td><td>форма правления и идеология: обе настройки и итоговые проценты</td></tr><tr><td><code>/t minion</code></td><td>ваши миньоны; <code>/t minion trust &lt;ник&gt;</code> — пустить друга к ним; <code>/t minion list</code> — где стоят и лимиты</td></tr><tr><td><code>/t online [город]</code></td><td>кто из жителей в сети — своего или любого города</td></tr><tr><td><code>/tc &lt;текст&gt;</code></td><td>чат города</td></tr></tbody></table></div>
 <p>Полный список: <a href="/wiki/commands">Справочник команд</a>.</p></div></article></div></div></main></div>
     <script>(function swap() {
   const page = document.querySelector(".seo-static"), root = document.getElementById("root");
