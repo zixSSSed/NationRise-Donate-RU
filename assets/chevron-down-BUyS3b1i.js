@@ -1,0 +1,1 @@
+import{ac as n,ad as t,r,ae as s,w as a}from"./index-CRepci7T.js";function d(){!n.current&&t();const[o]=r.useState(s.current);return o}const e={name:"chevron-down",size:24,node:[["path",{d:"m6 9 6 6 6-6",key:"qrunsl"}]]};e.node;const u=a(e);export{u as C,d as u};
